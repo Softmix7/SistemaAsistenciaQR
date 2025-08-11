@@ -1,0 +1,105 @@
+
+.container, .container-lg, .container-md, .container-sm, .container-xl {
+    max-width: 1000px;
+}
+
+.csstitulocard {
+    background: #435d7d;
+    color: #fff;
+    padding: 16px 30px;
+}
+
+
+.fondoprincipal {
+        background:#d2e8ff url("../blue9.jpg");
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        -o-background-size: cover;
+        background-size: cover;
+}
+
+.card-primary.card-outline {
+    border-top: 0px solid #007bff;
+}
+
+
+.efecto {
+    width: 100%;
+    background: #fff;
+    padding: 0px;
+    height: 55px;
+}
+
+.efecto .input-data {
+    height: 37px;
+    width: 100%;
+    position: relative;
+}
+
+.efecto .input-data input {
+    height: 37px;
+    width: 100%;
+    border: none;
+    outline: 0px;
+    font-size: 15px;
+    padding-top: 5px;
+    padding-left: 0;
+    border-bottom: 1px solid silver;
+    border-radius: 0px 0px 0px 0px;
+    text-transform: uppercase;
+}
+
+.input-data input:focus~.nomlabel,.isValid~.nomlabel {
+    transform: translateY(-25px);
+    font-size: 14px;
+    color: grey;
+    /* border-bottom: 1px solid #1C6EA4; */
+}
+
+.efecto .input-data .nomlabel {
+    font-weight: normal;
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    color: grey;
+    pointer-events: none;
+    transition: all 0.4s ease;
+    font-size: 14px;
+}
+
+.input-data .underline {
+    position: absolute;
+    height: 1.5px;
+    width: 100%;
+    bottom: 0;
+    padding: -7px 12px;
+}
+
+.input-data .underline:before {
+    position: absolute;
+    content: "";
+    height: 100%;
+    width: 100%;
+    background: #09F;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.4s ease;
+}
+
+.input-data input:focus~.underline:before,
+.input-data input.isValid~.underline:before {
+    transform: scaleX(1);
+    height: 2px;
+}
+
+.captcha {
+    width: 100%;
+    clear: both;
+    display: inherit;
+    border: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f6f6f6;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+}
